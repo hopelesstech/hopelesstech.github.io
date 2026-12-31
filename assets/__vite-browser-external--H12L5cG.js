@@ -1,0 +1,1 @@
+import{d as e}from"./obrero-DQL_buQZ.js";var t=/* @__PURE__ */ e(((e,t)=>{t.exports={}}));export default t();export{t};
